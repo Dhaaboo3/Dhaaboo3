@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/profile.jpg" alt="Abdinoor Suleman profile picture" width="180" />
+</p>
+
 # Hi, I'm Abdinoor Suleman 👋
 
 ### Software Engineer | C# & .NET Developer | AI Enthusiast
