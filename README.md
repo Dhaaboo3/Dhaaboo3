@@ -36,6 +36,20 @@ Explore my background, skills, and software engineering work.
 - Automation and developer tools
 - Cloud-based AI services
 
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Dhaaboo3&show_icons=true&hide_border=true&theme=transparent" alt="Dhaaboo3 GitHub statistics" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhaaboo3&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Dhaaboo3&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
+</p>
+
 ## 🌐 Find Me Online
 
 - **Portfolio:** [abdinooresume.tryasp.net](https://abdinooresume.tryasp.net/)
