@@ -1,16 +1,47 @@
-## Hi there 👋
+# Hi, I'm Abdinoor Suleman 👋
 
-<!--
-**Dhaaboo3/Dhaaboo3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer | C# & .NET Developer | AI Enthusiast
 
-Here are some ideas to get you started:
+I build software with a focus on practical solutions, clean architecture, and accessible technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Working with **C#, .NET, ASP.NET Core, and SQL Server**
+- 🤖 Building **AYMAN**, an open-source AI assistant
+- 🌍 Interested in Somali-language AI and multilingual technology
+- 👁️ Exploring computer vision, ONNX, and intelligent automation
+- 📚 Always learning, building, and improving
+
+## 🚀 Featured Projects
+
+### [AYMAN — Open-Source AI Assistant](https://github.com/Dhaaboo/AYMAN)
+A modular, cloud-based AI assistant project with a focus on Somali-language text and voice interaction, and a roadmap for expanding AI capabilities.
+
+### [Online Resume & Portfolio](https://abdinooresume.tryasp.net/)
+Explore my background, skills, and software engineering work.
+
+## 🛠️ Technologies & Tools
+
+**Languages & Frameworks**
+- C#
+- .NET / ASP.NET Core
+
+**Data & Development**
+- Microsoft SQL Server
+- REST APIs
+- Git & GitHub
+- Visual Studio
+
+**Areas of Interest**
+- Artificial Intelligence
+- Computer Vision & ONNX
+- Automation and developer tools
+- Cloud-based AI services
+
+## 🌐 Find Me Online
+
+- **Portfolio:** [abdinooresume.tryasp.net](https://abdinooresume.tryasp.net/)
+- **GitHub:** [@Dhaaboo3](https://github.com/Dhaaboo3)
+- **AYMAN:** [github.com/Dhaaboo/AYMAN](https://github.com/Dhaaboo/AYMAN)
+
+---
+
+*Building, learning, and creating technology that makes a difference.* 🚀
